@@ -1,4 +1,4 @@
-# MPCVR_CHS — MPC Video Renderer 简体中文汉化包
+# MPC-Video-Renderer-zh-CN — MPC Video Renderer 简体中文汉化包
 
 基于 Python 标准库与 Win32 原生资源 API 的 [MPC Video Renderer](https://github.com/Aleksoid1978/VideoRenderer)（`MpcVideoRenderer64.ax` / `MpcVideoRenderer.ax`）简体中文汉化补丁，不修改代码段，仅替换：
 
