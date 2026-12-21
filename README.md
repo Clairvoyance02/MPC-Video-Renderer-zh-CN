@@ -1,5 +1,7 @@
 # MPC-Video-Renderer-zh-CN — MPC Video Renderer 简体中文汉化包
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 基于 Python 标准库与 Win32 原生资源 API 的 [MPC Video Renderer](https://github.com/Aleksoid1978/VideoRenderer)（`MpcVideoRenderer64.ax` / `MpcVideoRenderer.ax`）简体中文汉化补丁，不修改代码段，仅替换：
 
 - PE 资源：`RT_DIALOG #102`（33 项界面标签/按钮）与 `RT_STRING #7`（`设置` / `信息`）
